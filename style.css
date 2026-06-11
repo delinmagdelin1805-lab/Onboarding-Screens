@@ -1,0 +1,261 @@
+/* Reset */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* Body */
+
+body{
+  min-height:100vh;
+
+  background:#020617;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  font-family:'Poppins', sans-serif;
+
+  padding:20px;
+}
+
+/* App */
+
+.app{
+  width:100%;
+
+  display:flex;
+
+  justify-content:center;
+}
+
+/* Phone */
+
+.phone{
+  width:360px;
+
+  height:720px;
+
+  background:white;
+
+  border-radius:40px;
+
+  overflow:hidden;
+
+  position:relative;
+
+  box-shadow:
+    0 20px 60px rgba(0,0,0,0.5);
+}
+
+/* Screen */
+
+.screen{
+  position:absolute;
+
+  width:100%;
+  height:100%;
+
+  display:none;
+
+  flex-direction:column;
+
+  justify-content:center;
+
+  align-items:center;
+
+  text-align:center;
+
+  padding:40px;
+
+  color:#111827;
+}
+
+/* Active Screen */
+
+.screen.active{
+  display:flex;
+}
+
+/* Icon */
+
+.icon{
+  width:120px;
+  height:120px;
+
+  border-radius:35px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #7c3aed
+    );
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  margin-bottom:35px;
+}
+
+/* Icon Style */
+
+.icon i{
+  font-size:50px;
+
+  color:white;
+}
+
+/* Heading */
+
+.screen h1{
+  font-size:42px;
+
+  margin-bottom:20px;
+}
+
+/* Paragraph */
+
+.screen p{
+  font-size:18px;
+
+  line-height:1.9;
+
+  color:#475569;
+}
+
+/* Bottom Section */
+
+.bottom{
+  position:absolute;
+
+  bottom:0;
+
+  width:100%;
+
+  padding:30px;
+
+  background:white;
+}
+
+/* Dots */
+
+.dots{
+  display:flex;
+
+  justify-content:center;
+
+  gap:12px;
+
+  margin-bottom:25px;
+}
+
+/* Dot */
+
+.dot{
+  width:14px;
+  height:14px;
+
+  border-radius:50%;
+
+  background:#cbd5e1;
+
+  transition:0.3s;
+}
+
+/* Active Dot */
+
+.dot.active{
+  width:40px;
+
+  border-radius:20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #7c3aed
+    );
+}
+
+/* Buttons */
+
+.buttons{
+  display:flex;
+
+  gap:15px;
+}
+
+/* Button */
+
+button{
+  flex:1;
+
+  padding:18px;
+
+  border:none;
+
+  border-radius:18px;
+
+  font-size:16px;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+/* Prev */
+
+#prev{
+  background:#e2e8f0;
+
+  color:#111827;
+}
+
+/* Next */
+
+#next{
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #7c3aed
+    );
+
+  color:white;
+}
+
+/* Hover */
+
+button:hover{
+  transform:
+    translateY(-4px);
+}
+
+/* Responsive */
+
+@media(max-width:500px){
+
+  .phone{
+    width:100%;
+    height:680px;
+  }
+
+  .screen h1{
+    font-size:34px;
+  }
+
+  .screen p{
+    font-size:16px;
+  }
+}
